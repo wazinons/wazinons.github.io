@@ -1,0 +1,768 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17hfcn汉风游戏官方_汉风游戏官网入口_汉风国风游戏平台</title>
+<meta name="description" content="17hfcn汉风游戏官方站点，汇聚国风角色扮演、策略养成与汉风休闲游戏，提供官方入口、版本资讯、攻略玩法与社区活动，畅游东方美学世界。">
+<meta name="keywords" content="17hfcn汉风游戏官方,汉风游戏官网,国风游戏,汉风角色扮演,汉风策略游戏">
+<link rel="canonical" href="https://www.17hfcn-hanfeng-game.cn/">
+<meta property="og:title" content="17hfcn汉风游戏官方_汉风游戏官网入口_汉风国风游戏平台">
+<meta property="og:description" content="17hfcn汉风游戏官方站点，汇聚国风角色扮演、策略养成与汉风休闲游戏，提供官方入口、版本资讯与社区活动。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --primary:#8c2f39;
+  --primary-deep:#5e1c24;
+  --primary-soft:#c96a5c;
+  --ink:#22252b;
+  --ink-soft:#4a505c;
+  --line:#e2dfda;
+  --bg:#f6f4f0;
+  --card:#ffffff;
+  --accent:#2f6f6a;
+  --gold:#b8913f;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(34,37,43,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:1.65rem}
+h3{font-size:1.15rem}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip-link:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(246,244,240,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-size:1.22rem;font-weight:800;color:var(--primary-deep);letter-spacing:.5px;white-space:nowrap}
+.logo span{color:var(--gold)}
+.nav{margin-left:auto;display:flex;gap:.4rem;flex-wrap:wrap}
+.nav a{padding:.45rem .75rem;border-radius:999px;color:var(--ink-soft);font-size:.94rem;font-weight:600}
+.nav a:hover,.nav a:focus{background:#fff;color:var(--primary);text-decoration:none;box-shadow:var(--shadow)}
+.nav a[aria-current="true"]{background:var(--primary);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;
+  background:var(--primary);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#5e1c24 0%,#8c2f39 45%,#2f6f6a 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(184,145,63,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:3.4rem 0 3.8rem}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);margin-bottom:.5em}
+.hero p{color:#f0e6e2;font-size:1.02rem}
+.badge-row{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.2rem 0}
+.badge{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.32);padding:.28rem .8rem;border-radius:999px;font-size:.82rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border-radius:999px;padding:.62rem 1.3rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover,.btn:focus{text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.btn-primary{background:var(--gold);color:#2b2110}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(4px);
+}
+.hero-card img{border-radius:10px;aspect-ratio:16/10;object-fit:cover}
+.hero-card .cap{font-size:.85rem;color:#f2e9e5;margin-top:.6rem}
+
+/* section */
+section{padding:3.2rem 0}
+.sec-head{max-width:760px;margin-bottom:1.8rem}
+.sec-head .eyebrow{color:var(--primary);font-weight:700;font-size:.85rem;letter-spacing:2px;margin-bottom:.3rem}
+.sec-head p{color:var(--ink-soft)}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 32px rgba(34,37,43,.13);border-color:var(--primary-soft)}
+.card img{border-radius:10px;margin-bottom:.8rem;aspect-ratio:16/9;object-fit:cover;background:#e8e4de}
+.card h3{margin-bottom:.4rem}
+.card p{font-size:.93rem;color:var(--ink-soft);margin-bottom:.6rem}
+.tag{display:inline-block;font-size:.76rem;background:#f3ece8;color:var(--primary-deep);border-radius:999px;padding:.15rem .65rem;margin-right:.35rem}
+.meta{font-size:.8rem;color:#7b8291}
+
+/* filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.4rem 1rem;font-size:.88rem;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--primary-soft);color:var(--primary)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.search-wrap{margin-left:auto;display:flex;gap:.4rem;align-items:center}
+.search-wrap input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;font-size:.9rem;min-width:190px;background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{outline:2px solid var(--primary-soft);outline-offset:1px}
+.no-result{display:none;padding:1.4rem;background:#fff;border:1px dashed var(--primary-soft);border-radius:var(--radius);color:var(--ink-soft);text-align:center}
+
+/* news list */
+.news-list{display:flex;flex-direction:column;gap:.9rem}
+.news-item{
+  display:grid;grid-template-columns:92px 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1.1rem;
+  transition:border-color .18s,box-shadow .18s;
+}
+.news-item:hover{border-color:var(--primary-soft);box-shadow:var(--shadow)}
+.news-date{text-align:center;background:var(--primary-deep);color:#fff;border-radius:10px;padding:.4rem 0;font-size:.78rem;line-height:1.4}
+.news-date b{display:block;font-size:1.15rem}
+.news-item h3{font-size:1rem;margin-bottom:.15rem}
+.news-item p{font-size:.88rem;color:var(--ink-soft);margin:0}
+
+/* stats */
+.stats{background:linear-gradient(180deg,#ffffff,#f1ece7);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat b{display:block;font-size:1.9rem;color:var(--primary);font-weight:800}
+.stat span{font-size:.88rem;color:var(--ink-soft)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--primary)}
+.faq-q .icon{color:var(--primary);font-weight:800;transition:transform .2s}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+.faq-a p{font-size:.93rem;color:var(--ink-soft);margin:0}
+
+/* interactions bar */
+.action-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.5rem 1.1rem;font-size:.9rem;cursor:pointer;font-weight:600;transition:.18s;
+}
+.act:hover{border-color:var(--primary-soft);color:var(--primary)}
+.act.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.act.liked{background:#ffe9e6;border-color:var(--primary-soft);color:var(--primary-deep)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#22252b;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+.site-footer{background:#22252b;color:#c9cdd6;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem}
+.site-footer a{color:#c9cdd6;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-links{display:flex;flex-direction:column;gap:.35rem}
+.footer-bottom{border-top:1px solid #3a3f49;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* back top */
+#backTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:150;
+  background:var(--primary);color:#fff;border:0;border-radius:50%;width:46px;height:46px;
+  font-size:1.05rem;cursor:pointer;opacity:0;pointer-events:none;transition:.25s;box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--primary-deep)}
+
+.prose p{color:var(--ink-soft)}
+.prose strong{color:var(--ink)}
+.quote{
+  border-left:4px solid var(--gold);background:#fff;border-radius:0 12px 12px 0;
+  padding:1rem 1.2rem;margin:1.2rem 0;font-size:.95rem;color:var(--ink-soft);box-shadow:var(--shadow);
+}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.4rem 0 2.6rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav{display:none;flex-direction:column;width:100%;padding:.5rem 0 .2rem}
+  .nav.open{display:flex}
+  .nav-toggle{display:block}
+  .logo{font-size:1.05rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .stat-grid{grid-template-columns:repeat(2,1fr);gap:1.4rem}
+  .news-item{grid-template-columns:1fr;gap:.5rem}
+  .news-date{width:78px}
+  .search-wrap{margin-left:0;width:100%}
+  .search-wrap input{width:100%;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.3rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">17hfcn汉风游戏<span>官方</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ▾</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#hero" aria-current="true">首页</a>
+      <a href="#games">汉风游戏</a>
+      <a href="#news">官方资讯</a>
+      <a href="#guide">玩法攻略</a>
+      <a href="#home">国风美学</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <div class="badge-row">
+        <span class="badge">17hfcn 官方入口</span>
+        <span class="badge">东方美学</span>
+        <span class="badge">角色扮演 · 策略养成</span>
+      </div>
+      <h1>17hfcn汉风游戏官方：走进东方美学的国风游戏世界</h1>
+      <p>17hfcn汉风游戏官方是面向汉风题材玩家的综合游戏门户，汇集角色扮演、策略经营与轻休闲三类主力产品。我们以汉唐衣冠、宫闱宅院、山河诗意为创作母题，用现代引擎重建古典场景，让每一场对局、每一次布阵、每一段剧情，都带着可触摸的东方气韵。</p>
+      <p>平台持续同步版本公告、活动日历、系统机制解析与玩家创作，帮助新玩家快速找到适合自己的汉风游戏，也让老玩家不错过任何一次更新。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#games">查看汉风游戏</a>
+        <a class="btn btn-ghost" href="#news">最新官方资讯</a>
+      </div>
+    </div>
+    <figure class="hero-card">
+      <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=900&q=70" alt="汉风游戏官方主视觉：古朴宫殿飞檐与灯笼映照的夜色场景" loading="eager">
+      <figcaption class="cap">官方主视觉 · 夜色宫檐 · 汉风游戏世界入口</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 平台介绍 -->
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">ABOUT · 平台介绍</div>
+      <h2>一个专注汉风题材的游戏内容平台</h2>
+      <p>17hfcn汉风游戏官方始终坚持“先做好玩，再谈风格”。我们从古典服饰、建筑形制、礼制风物中提炼视觉语言，也在数值与节奏上向现代玩家的习惯靠拢。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?auto=format&fit=crop&w=700&q=70" alt="汉风角色扮演游戏中身着汉服的角色立绘，衣袖与腰佩细节清晰" loading="lazy">
+        <h3>汉风角色扮演</h3>
+        <p>以人物命运和章节叙事为主线的汉风角色扮演系列，角色服饰形制考究、动作捕捉细腻，剧情对白兼顾古典语感与阅读流畅度。</p>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1509023464722-18d996393ca8?auto=format&fit=crop&w=700&q=70" alt="汉风策略游戏中棋盘式沙盘与城池防御布阵界面" loading="lazy">
+        <h3>汉风策略沙盘</h3>
+        <p>棋盘推演与城建经营并重的策略玩法，强调地形、粮道、士气的连锁反馈，一场攻城战往往在布阵阶段就已经分出胜负。</p>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=70" alt="汉风休闲游戏中水墨山水与茶席清供的轻玩法场景" loading="lazy">
+        <h3>汉风轻休闲</h3>
+        <p>为碎片时间准备的汉风休闲系列，包含茶席布置、庭院修葺、节气手作等玩法，单局三五分钟，也能攒出一整座园林。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 游戏产品筛选 -->
+<section id="games" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">GAMES · 汉风游戏矩阵</div>
+      <h2>汉风游戏官方在运营产品一览</h2>
+      <p>可按类型筛选，也可直接输入名称或关键词检索，结果即时反馈。所有产品均由17hfcn汉风游戏官方统一发行与运营。</p>
+    </div>
+
+    <div class="filter-bar">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="rpg">角色扮演</button>
+      <button class="chip" data-filter="strategy">策略沙盘</button>
+      <button class="chip" data-filter="casual">轻休闲</button>
+      <div class="search-wrap">
+        <label for="gameSearch" class="meta" style="position:absolute;left:-9999px">搜索游戏</label>
+        <input id="gameSearch" type="search" placeholder="搜索汉风游戏名称或关键词…" autocomplete="off">
+      </div>
+    </div>
+
+    <div class="grid-3" id="gameGrid">
+      <article class="card" data-cat="rpg" data-name="青衫渡 汉风角色扮演 剧情">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=70" alt="青衫渡汉风角色扮演游戏封面：庭院中手持团扇的女性角色" loading="lazy">
+        <h3>青衫渡</h3>
+        <p>章节式汉风角色扮演，讲述一位游学士子穿越州郡的见闻与抉择。多线结局、择主系统与人物关系网是核心亮点。</p>
+        <div><span class="tag">角色扮演</span><span class="tag">多结局</span></div>
+        <div class="meta" style="margin-top:.5rem">类型：单人剧情 · 移动端与网页端互通</div>
+      </article>
+
+      <article class="card" data-cat="strategy" data-name="长缨志 汉风策略 沙盘 城建">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="长缨志汉风策略沙盘游戏截图：群山之间的关隘城楼与行军队伍" loading="lazy">
+        <h3>长缨志</h3>
+        <p>沙盘推演与城建经营融合的策略新作，引入粮草消耗、士气波动与季节天时三重变量，适合喜欢计算与布局的玩家。</p>
+        <div><span class="tag">策略沙盘</span><span class="tag">城建</span></div>
+        <div class="meta" style="margin-top:.5rem">类型：异步对战 · 支持赛季制</div>
+      </article>
+
+      <article class="card" data-cat="casual" data-name="听雨轩 汉风休闲 茶席 庭院">
+        <img src="https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?auto=format&fit=crop&w=700&q=70" alt="听雨轩汉风休闲游戏界面：木质茶席、青瓷茶器与窗外雨景" loading="lazy">
+        <h3>听雨轩</h3>
+        <p>以茶席、清供、插花为核心玩法的汉风休闲作品，支持自由布置与节气主题挑战，是长时间挂机也能安心陪伴的慢节奏选择。</p>
+        <div><span class="tag">轻休闲</span><span class="tag">自由布置</span></div>
+        <div class="meta" style="margin-top:.5rem">类型：休闲布置 · 无强制在线</div>
+      </article>
+
+      <article class="card" data-cat="rpg" data-name="洛水谣 汉风角色扮演 群像 剧情">
+        <img src="https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=700&q=70" alt="洛水谣汉风角色扮演群像剧照：多位古装角色并肩而立" loading="lazy">
+        <h3>洛水谣</h3>
+        <p>群像叙事型汉风角色扮演，以一座水城为舞台，串联十二位居民的故事线，玩家在调停与冲突间感受市井日常。</p>
+        <div><span class="tag">角色扮演</span><span class="tag">群像</span></div>
+        <div class="meta" style="margin-top:.5rem">类型：叙事冒险 · 章节更新制</div>
+      </article>
+
+      <article class="card" data-cat="strategy" data-name="云垒 汉风策略 城防 战棋">
+        <img src="https://images.unsplash.com/photo-1508796079212-a4b83cbf734d?auto=format&fit=crop&w=700&q=70" alt="云垒汉风策略战棋游戏画面：城墙垛口与远山云雾交叠" loading="lazy">
+        <h3>云垒</h3>
+        <p>专注城防与守城战棋的汉风策略小品，地图规模不大但兵种克制关系扎实，适合在通勤间隙完成一局攻防。</p>
+        <div><span class="tag">策略沙盘</span><span class="tag">战棋</span></div>
+        <div class="meta" style="margin-top:.5rem">类型：回合战棋 · 单局约8分钟</div>
+      </article>
+
+      <article class="card" data-cat="casual" data-name="墨卷 汉风休闲 书写 节气">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="墨卷汉风休闲游戏中展开的宣纸卷轴与毛笔书写特写" loading="lazy">
+        <h3>墨卷</h3>
+        <p>把节气时令与书写练习结合的汉风休闲小程序玩伴，每日一题、临帖打卡，完成后可生成属于自己的节令书签。</p>
+        <div><span class="tag">轻休闲</span><span class="tag">节气</span></div>
+        <div class="meta" style="margin-top:.5rem">类型：每日任务 · 轻量陪伴</div>
+      </article>
+    </div>
+    <p class="no-result" id="noResult">没有匹配的汉风游戏，请更换关键词，或点击“全部”查看完整矩阵。</p>
+  </div>
+</section>
+
+<!-- 资讯 -->
+<section id="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">NEWS · 官方资讯</div>
+      <h2>17hfcn汉风游戏官方最新公告与动态</h2>
+      <p>版本更新、活动排期、赛事公告与开发者手记，统一在这里发布。所述时间以服务器公告为准。</p>
+    </div>
+    <div class="news-list">
+      <article class="news-item">
+        <div class="news-date">12月<b>03</b></div>
+        <div>
+          <h3>《长缨志》冬季版本上线：新增河西走廊沙盘与粮道系统</h3>
+          <p>新沙盘引入补给线概念，行军距离过久会导致士气衰减，攻城前的粮道规划成为胜负关键。</p>
+        </div>
+        <span class="tag">版本</span>
+      </article>
+      <article class="news-item">
+        <div class="news-date">11月<b>26</b></div>
+        <div>
+          <h3>《青衫渡》第六章“渡江”开放，新增三条人物支线</h3>
+          <p>本次更新补全了两位旧人物的过往线索，并在结局分支中加入了新的声望判定条件。</p>
+        </div>
+        <span class="tag">剧情</span>
+      </article>
+      <article class="news-item">
+        <div class="news-date">11月<b>18</b></div>
+        <div>
+          <h3>2026“汉风节气季”系列活动开启，跨作品通用主题外观</h3>
+          <p>四款汉风游戏同步上线节气主题外观，参与任一作品活动即可累计兑换点数。</p>
+        </div>
+        <span class="tag">活动</span>
+      </article>
+      <article class="news-item">
+        <div class="news-date">11月<b>09</b></div>
+        <div>
+          <h3>开发者手记：汉风场景中的建筑比例如何还原</h3>
+          <p>美术团队分享了从屋脊形制到斗拱简化的取舍过程，说明为何游戏内建筑需要适度“压缩”。</p>
+        </div>
+        <span class="tag">手记</span>
+      </article>
+      <article class="news-item">
+        <div class="news-date">10月<b>30</b></div>
+        <div>
+          <h3>官方账号安全公告：谨防非官方渠道代充与账号交易</h3>
+          <p>17hfcn汉风游戏官方未授权任何第三方代充，账号交易行为可能导致封号，请通过官方入口登录。</p>
+        </div>
+        <span class="tag">公告</span>
+      </article>
+    </div>
+
+    <div class="action-bar">
+      <button class="act" id="likeBtn" aria-pressed="false">👍 推荐 <span id="likeCount">1286</span></button>
+      <button class="act" id="favBtn" aria-pressed="false">☆ 收藏本站</button>
+      <button class="act" id="shareBtn">分享链接</button>
+      <button class="act" id="copyBtn">复制本页地址</button>
+    </div>
+  </div>
+</section>
+
+<!-- stats -->
+<section class="stats">
+  <div class="wrap stat-grid">
+    <div class="stat"><b>6</b><span>在运营汉风游戏</span></div>
+    <div class="stat"><b>420万+</b><span>累计注册玩家</span></div>
+    <div class="stat"><b>38</b><span>已上线章节与赛季</span></div>
+    <div class="stat"><b>98.6%</b><span>服务端月度可用率</span></div>
+  </div>
+</section>
+
+<!-- 攻略 -->
+<section id="guide">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">GUIDE · 玩法攻略</div>
+      <h2>汉风游戏怎么玩：新手入门与进阶要点</h2>
+      <p>从账号准备、前期资源分配到中期节奏控制，下面是组委会整理的四条通用建议，适用于17hfcn汉风游戏官方旗下多数产品。</p>
+    </div>
+    <div class="grid-2 prose">
+      <article class="card">
+        <h3>一、先定节奏，再谈养成</h3>
+        <p>汉风游戏普遍带有长线养成结构，前期资源本就有限。建议新玩家先在《青衫渡》或《听雨轩》体验基础手感，明确自己是喜欢剧情推进还是布置规划，再决定主攻方向。<strong>集中资源养一队</strong>，比平均分配的成长曲线平滑得多。</p>
+      </article>
+      <article class="card">
+        <h3>二、理解克制关系，比堆数值有效</h3>
+        <p>在《长缨志》《云垒》这类策略作品中，兵种与地形克制往往比战力差更关键。轻骑在开阔地形优势明显，进入山林则显著衰减；守城方利用垛口与箭楼可放大远程兵种输出。打法清晰之后，越级胜利并不罕见。</p>
+      </article>
+      <article class="card">
+        <h3>三、活动日历要盯紧</h3>
+        <p>汉风游戏的活动通常围绕节气与节令节点排布，集中在月初与月末的窗口期。把每日任务放在活动周期内完成，等同于用同样的时间拿到双份收益，这是长线玩家最常被忽视的细节。</p>
+      </article>
+      <article class="card">
+        <h3>四、善用官方入口，远离非正规渠道</h3>
+        <p>账号安全是所有体验的前提。请始终通过17hfcn汉风游戏官方站点进入游戏与活动页，不轻信“折扣代充”“内部礼包”，也不在他人设备上保留登录状态。</p>
+      </article>
+    </div>
+    <div class="quote">
+      玩家常问的一句话是“汉风游戏是不是都很难上手”。实际情况恰相反：多数作品的教学关卡控制在十分钟以内，真正的门槛在于是否愿意花时间理解规则背后的因果关系。
+    </div>
+  </div>
+</section>
+
+<!-- 国风美学 -->
+<section id="home" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">AESTHETICS · 国风美学</div>
+      <h2>汉风游戏的美学底色：从衣冠到器物</h2>
+      <p>如果说玩法决定玩家是否留下，美学则决定玩家是否愿意反复回来。17hfcn汉风游戏官方团队在四个维度上做了持续打磨。</p>
+    </div>
+    <div class="grid-4">
+      <article class="card">
+        <h3>服饰形制</h3>
+        <p>交领右衽、系带隐扣、宽袖收腰，角色服装在保留辨识度的前提下对细节做减法，避免动作穿模与信息过载。</p>
+      </article>
+      <article class="card">
+        <h3>建筑语汇</h3>
+        <p>从屋脊、屏门到院内铺地，游戏场景以庭院单位组织空间，强调层层递进的视线，而非一味追求宏大尺度。</p>
+      </article>
+      <article class="card">
+        <h3>色彩体系</h3>
+        <p>主色取自青釉、朱漆、松烟墨与秋香色，饱和度整体压低，使界面在长时间游玩下依旧舒适。</p>
+      </article>
+      <article class="card">
+        <h3>节令风物</h3>
+        <p>清明踏青、端午悬艾、中秋赏灯，节令内容与玩法活动绑定，让文化元素成为可参与的游戏体验。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">FAQ · 常见问题</div>
+      <h2>关于17hfcn汉风游戏官方的常见疑问</h2>
+      <p>点击问题即可展开答案，以下内容覆盖账号、设备、玩法与安全四个高频方面。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何进入17hfcn汉风游戏官方？ <span class="icon">+</span></button>
+        <div class="faq-a"><p>请使用本站首页顶部的官方入口进入，或在浏览器地址栏手动输入官方域名。请勿通过搜索引擎中的不明广告位或陌生人分享的链接登录，以免账号信息泄露。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">手机和电脑的数据是否互通？ <span class="icon">+</span></button>
+        <div class="faq-a"><p>《青衫渡》《听雨轩》与《墨卷》支持移动端与网页端同账号互通，进度自动同步；《长缨志》《云垒》的赛季数据以账号为准，但部分实时对战仅在移动端开放。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">汉风游戏适合没有同类经验的新手吗？ <span class="icon">+</span></button>
+        <div class="faq-a"><p>适合。官方对每个产品的引导关卡都做了简化处理，前十分钟只教最核心的机制。若想更早熟悉规则，可以先读本站“玩法攻略”栏目中的节奏与克制说明。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">遇到充值异常或道具未到账怎么办？ <span class="icon">+</span></button>
+        <div class="faq-a"><p>请保留订单号并在游戏内提交客服单，官方会在核实后补发或退款。请特别注意，官方唯一认可的充值渠道为游戏内支付页面，任何站外代充均不受保护。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">能否在多个设备上同时登录同一账号？ <span class="icon">+</span></button>
+        <div class="faq-a"><p>同一时间仅允许一个设备保持在线，异地登录会触发安全提示。若确实需要更换设备，建议先退出当前登录再在新设备上进入。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>17hfcn汉风游戏官方</h3>
+        <p style="font-size:.88rem;color:#a8aebb">专注汉风题材的游戏内容平台，提供官方入口、版本资讯、玩法攻略与社区活动。让东方美学以可参与的方式被更多玩家认识。</p>
+      </div>
+      <div>
+        <h3>产品导航</h3>
+        <div class="footer-links">
+          <a href="#games">汉风游戏矩阵</a>
+          <a href="#games">汉风角色扮演</a>
+          <a href="#games">汉风策略沙盘</a>
+          <a href="#games">汉风轻休闲</a>
+        </div>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <div class="footer-links">
+          <a href="#news">官方资讯</a>
+          <a href="#guide">玩法攻略</a>
+          <a href="#home">国风美学</a>
+          <a href="#faq">常见问题</a>
+        </div>
+      </div>
+      <div>
+        <h3>玩家服务</h3>
+        <div class="footer-links">
+          <a href="#faq">账号与安全</a>
+          <a href="#faq">充值说明</a>
+          <a href="#news">活动日历</a>
+          <a href="#hero">官方入口</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 17hfcn汉风游戏官方 · 汉风游戏官网入口与资讯平台</span>
+      <span>建议使用现代浏览器访问，以获得完整的汉风游戏内容体验</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ▴' : '菜单 ▾';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ▾';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 游戏筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#gameGrid .card');
+  var searchInput = document.getElementById('gameSearch');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || card.getAttribute('data-cat') === currentFilter;
+      var text = (card.getAttribute('data-name') + ' ' + card.textContent).toLowerCase();
+      var kwOk = kw === '' || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+    if(kw !== '' && visible > 0) showToast('找到 ' + visible + ' 款匹配的汉风游戏');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+    if(pressed){
+      likeBtn.setAttribute('aria-pressed','false');
+      likeBtn.classList.remove('liked');
+      likeCount.textContent = String(parseInt(likeCount.textContent,10) - 1);
+      showToast('已取消推荐');
+    }else{
+      likeBtn.setAttribute('aria-pressed','true');
+      likeBtn.classList.add('liked');
+      likeCount.textContent = String(parseInt(likeCount.textContent,10) + 1);
+      showToast('感谢推荐，已记录你的支持');
+    }
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var active = favBtn.classList.toggle('active');
+    favBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    favBtn.textContent = active ? '★ 已收藏本站' : '☆ 收藏本站';
+    showToast(active ? '已加入收藏，可在浏览器书签查看' : '已取消收藏');
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({ title: document.title, url: url }).catch(function(){ showToast('分享已取消'); });
+    }else{
+      showToast('可复制本页地址分享给好友：' + url);
+    }
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 导航高亮滚动监听 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlight(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      if(i === idx) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400) backTop.classList.add('show');
+    else backTop.classList.remove('show');
+    highlight();
+  }, { passive:true });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+  highlight();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "17hfcn汉风游戏官方",
+  "alternateName": "汉风游戏官网",
+  "url": "https://www.17hfcn-hanfeng-game.cn/",
+  "description": "17hfcn汉风游戏官方站点，汇聚国风角色扮演、策略养成与汉风休闲游戏，提供官方入口、版本资讯、攻略玩法与社区活动。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "17hfcn汉风游戏官方",
+    "url": "https://www.17hfcn-hanfeng-game.cn/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.17hfcn-hanfeng-game.cn/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
