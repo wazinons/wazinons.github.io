@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>jy改造系统人越变越美_形象改造变美指南_颜值提升方案</title>
+<meta name="description" content="jy改造系统人越变越美，提供审美诊断、发型妆容、体态管理与气质养成一站式形象改造方案，帮助每个人用科学方法持续变美。">
+<meta name="keywords" content="jy改造系统,人越变越美,形象改造,审美诊断,颜值提升,气质养成">
+<meta name="author" content="颜序工作室">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="jy改造系统 人越变越美">
+<meta property="og:description" content="从审美诊断到体态管理，jy改造系统以可执行的步骤帮助每个人稳步变美。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5d8a; --brand-2:#3f86a6; --accent:#e0a458;
+  --ink:#1c2530; --ink-2:#42505f; --line:#dde4ea;
+  --bg:#f5f8fa; --card:#ffffff; --soft:#e8f1f6;
+  --radius:16px; --shadow:0 8px 26px rgba(28,40,55,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink); background:var(--bg); line-height:1.75; font-size:clamp(15px,1.6vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+h1,h2,h3{line-height:1.35;margin:0 0 .5em}
+h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+h3{font-size:clamp(1.05rem,1.9vw,1.25rem)}
+p{margin:0 0 1em}
+
+/* ===== 顶部 ===== */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand);white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav{margin-left:auto;display:flex;gap:.25rem;align-items:center;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.95rem;
+  transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--soft);color:var(--brand);text-decoration:none}
+.nav a.is-active{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  width:44px;height:44px;border-radius:12px;font-size:1.2rem;cursor:pointer;
+}
+@media (max-width:860px){
+  .burger{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1.2rem 1rem;
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem;border-radius:10px}
+}
+
+/* ===== Hero ===== */
+.hero{
+  background:linear-gradient(140deg,#eef6fa 0%,#e3eef6 45%,#f6f1e7 100%);
+  padding:clamp(2.6rem,7vw,5rem) 0;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.7rem,4.6vw,2.9rem);letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero .lead{color:var(--ink-2);font-size:clamp(1rem,1.8vw,1.12rem)}
+.hero-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);position:relative}
+.hero-img figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.7rem 1rem;
+  background:linear-gradient(transparent,rgba(20,32,45,.78));color:#fff;font-size:.85rem;
+}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0 1.4rem;padding:0;list-style:none}
+.tags li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.28rem .8rem;font-size:.86rem;color:var(--ink-2)}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.75rem 1.5rem;border-radius:999px;
+  background:var(--brand);color:#fff;font-weight:600;border:0;cursor:pointer;font-size:.98rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(47,93,138,.28);text-decoration:none}
+.btn.ghost{background:#fff;color:var(--brand);border:1px solid var(--brand)}
+@media (max-width:768px){.hero-grid{grid-template-columns:1fr}}
+
+/* ===== 通用 section ===== */
+section{padding:clamp(2.2rem,6vw,4.2rem) 0}
+.sec-head{max-width:760px;margin-bottom:1.8rem}
+.sec-head p{color:var(--ink-2);margin:0}
+.kicker{display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--brand-2);font-weight:700;text-transform:uppercase}
+
+/* ===== 卡片网格 ===== */
+.grid{display:grid;gap:1.2rem}
+.grid.c3{grid-template-columns:repeat(3,1fr)}
+.grid.c2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c5d8e4}
+.card h3{margin-bottom:.35rem}
+.card p{color:var(--ink-2);margin:0 0 .8rem;font-size:.96rem}
+.card .meta{margin-top:auto;font-size:.85rem;color:#6a7887;display:flex;gap:.8rem;align-items:center;flex-wrap:wrap}
+@media (max-width:960px){.grid.c3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:680px){.grid.c3,.grid.c2{grid-template-columns:1fr}}
+
+/* ===== 搜索筛选 ===== */
+.filterbar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem}
+.filterbar input{
+  flex:1 1 220px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.filterbar input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(63,134,166,.18)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  cursor:pointer;font-size:.88rem;color:var(--ink-2);transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.is-on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-note{padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);color:#6a7887;text-align:center;display:none}
+
+/* ===== 文章列表 ===== */
+.article{border-top:1px solid var(--line);padding:1.5rem 0;display:grid;grid-template-columns:220px 1fr;gap:1.4rem}
+.article:first-child{border-top:0}
+.article figure{margin:0;border-radius:12px;overflow:hidden}
+.article h3 a{color:var(--ink)}
+.article h3 a:hover{color:var(--brand)}
+.article .excerpt{color:var(--ink-2);font-size:.96rem}
+.article .bar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;font-size:.86rem;color:#6a7887}
+.act{
+  background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:.32rem .85rem;
+  cursor:pointer;font-size:.85rem;color:var(--brand);transition:.18s;
+}
+.act:hover{background:#d8e8f2}
+.act.faved{background:var(--accent);color:#3a2a10;border-color:var(--accent)}
+@media (max-width:700px){.article{grid-template-columns:1fr}}
+
+/* ===== 步骤时间线 ===== */
+.steps{counter-reset:s;display:grid;gap:1rem}
+.step{
+  counter-increment:s;background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand-2);
+  border-radius:12px;padding:1.1rem 1.3rem;display:grid;grid-template-columns:44px 1fr;gap:1rem;align-items:start;
+}
+.step::before{
+  content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;
+  background:var(--soft);color:var(--brand);font-weight:800;font-size:1rem;
+}
+.step h3{margin:0 0 .25rem;font-size:1.05rem}
+.step p{margin:0;color:var(--ink-2);font-size:.95rem}
+
+/* ===== 数据/点评 ===== */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.3rem,3vw,1.9rem);color:var(--brand)}
+.stat span{font-size:.85rem;color:#6a7887}
+@media (max-width:680px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+.quote{
+  background:linear-gradient(120deg,#eef6fa,#f7f2e8);border-radius:var(--radius);
+  padding:1.6rem 1.8rem;border:1px solid var(--line);
+}
+.quote p{font-size:1.05rem;color:var(--ink)}
+.quote cite{font-style:normal;color:var(--brand);font-weight:700}
+
+/* ===== FAQ ===== */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:700}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+
+/* ===== 表单 ===== */
+.subscribe{
+  background:var(--brand);color:#fff;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);
+}
+.subscribe h2{color:#fff}
+.subscribe p{color:#dbe9f3}
+.form-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem}
+.form-row input{
+  flex:1 1 220px;padding:.8rem 1rem;border-radius:999px;border:0;font-size:.95rem;
+}
+.form-row .btn{background:var(--accent);color:#2b1e08}
+.form-row .btn:hover{box-shadow:0 10px 22px rgba(224,164,88,.35)}
+.form-msg{margin-top:.8rem;font-size:.9rem;color:#ffe9c4;min-height:1.2em}
+
+/* ===== 页脚 ===== */
+footer.site{background:#16232f;color:#c2d0dc;padding:2.4rem 0 1.4rem;font-size:.92rem}
+footer.site a{color:#9fc4dd}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.foot-grid h4{color:#fff;margin:0 0 .6rem;font-size:1rem}
+.foot-grid ul{list-style:none;margin:0;padding:0}
+.foot-grid li{margin-bottom:.4rem}
+.copy{border-top:1px solid #2c3d4c;margin-top:1.6rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8ea2b3;font-size:.85rem}
+@media (max-width:700px){.foot-grid{grid-template-columns:1fr}}
+
+/* ===== 返回顶部 & Toast ===== */
+#top{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:var(--shadow);z-index:60;
+}
+#top.show{display:block}
+#toast{
+  position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,20px);
+  background:#16232f;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:80;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <div class="logo">jy<span>改造系统</span></div>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#about" class="is-active">系统理念</a>
+      <a href="#pillars">改造维度</a>
+      <a href="#method">方法路径</a>
+      <a href="#library">实操案例</a>
+      <a href="#faq">常见疑问</a>
+      <a href="#join">加入计划</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="about">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">Brand System</span>
+      <h1>jy改造系统，让人<em>越变越美</em>的可执行方法论</h1>
+      <p class="lead">变美不是偶然的灵光一现，而是一套可以被拆解、被练习、被记录的系统。jy改造系统把形象提升拆成审美诊断、发型妆容、体态语言与气质养成四条主线，用每一周的小幅推进，换来一年后的整体转折。</p>
+      <ul class="tags">
+        <li>审美诊断</li><li>发型妆容</li><li>体态管理</li><li>气质养成</li><li>日常穿搭</li>
+      </ul>
+      <a class="btn" href="#method">查看改造路径</a>
+      <a class="btn ghost" href="#library" style="margin-left:.5rem">浏览实操案例</a>
+    </div>
+    <figure class="hero-img">
+      <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=900&q=60" alt="jy改造系统中进行面部审美诊断与妆容指导的日常场景" loading="lazy">
+      <figcaption>一次完整的形象诊断，通常从骨相与比例开始。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="pillars">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">改造维度</span>
+      <h2>四个维度，同步推进才是真正的越变越美</h2>
+      <p>只改发型容易反弹，只化妆容易失焦。jy改造系统强调四个维度彼此配合：一眼看上去的变化来自发型与妆容，站稳之后的信服力来自体态，而让人记住的，是气质与日常细节。</p>
+    </div>
+    <div class="grid c3">
+      <article class="card">
+        <h3>审美诊断</h3>
+        <p>通过脸型比例、肤色明度与个人生活场景三条线索，确定一个清晰的美学定位。诊断不是打分，而是找到最省力的优势放大方向。</p>
+        <div class="meta"><span>起点模块</span><span>约 90 分钟</span></div>
+      </article>
+      <article class="card">
+        <h3>发型与妆容</h3>
+        <p>发型决定轮廓，妆容决定气色。系统会给出通勤、聚会、拍摄三种场景的固定组合，减少每天的决策成本，让变美成为一种惯性。</p>
+        <div class="meta"><span>高频模块</span><span>3 套方案</span></div>
+      </article>
+      <article class="card">
+        <h3>体态与语言</h3>
+        <p>肩颈线路、站姿重心、眼神落点与表达节奏，构成别人对你的第一判断。每周两次、每次十五分钟的训练就足以建立稳定感。</p>
+        <div class="meta"><span>长期模块</span><span>8 周训练</span></div>
+      </article>
+      <article class="card">
+        <h3>气质养成</h3>
+        <p>气质来自稳定的秩序感：衣橱结构、作息节奏、说话方式与审美输入。系统提供一份可勾选的日常清单，让变化能被持续确认。</p>
+        <div class="meta"><span>沉淀模块</span><span>季度复盘</span></div>
+      </article>
+      <article class="card">
+        <h3>色彩与衣橱</h3>
+        <p>建立一份属于你的色彩档案，把常穿单品收敛到互相可搭配的范围，衣橱从堆积变成可检索的工具。</p>
+        <div class="meta"><span>实用模块</span><span>12 件基础</span></div>
+      </article>
+      <article class="card">
+        <h3>镜头表现</h3>
+        <p>静态照片与动态视频对表情的要求并不相同。掌握三种稳定的微笑与视线管理，让被拍摄不再成为负担。</p>
+        <div class="meta"><span>表达模块</span><span>现场演练</span></div>
+      </article>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>4</b><span>核心改造维度</span></div>
+      <div class="stat"><b>12</b><span>周完整周期</span></div>
+      <div class="stat"><b>36</b><span>可勾选日课</span></div>
+      <div class="stat"><b>92%</b><span>学员表示更自信</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="method" style="background:#fff;border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">方法路径</span>
+      <h2>一条清晰的路径，让越变越美有据可循</h2>
+      <p>jy改造系统把完整的 12 周拆成五个阶段。每一个阶段都有明确的产出物，你不需要凭感觉判断自己是否进步。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div>
+          <h3>第一阶段：基础建档</h3>
+          <p>拍摄正面、侧面与半身三组自然光照片，记录日常作息与穿着习惯，形成一份可以被反复对照的起点档案。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div>
+          <h3>第二阶段：定位收敛</h3>
+          <p>依据档案确定两到三个关键词作为个人美学定位，明确哪些方向不再尝试。收敛比尝试更难，也更有效。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div>
+          <h3>第三阶段：轮廓重塑</h3>
+          <p>完成发型调整与眉眼结构优化，这是外界体感变化最明显的一步。建议间隔两周复拍一次以便观察。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div>
+          <h3>第四阶段：日常固化</h3>
+          <p>把妆容与穿搭固化成三套可复用组合，让变美成为不需要每天重新思考的事情。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div>
+          <h3>第五阶段：气质沉淀</h3>
+          <p>通过体态训练、表达练习与审美输入，把外在变化转为稳定的个人风格，并在季度复盘中继续微调。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="library">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">实操案例</span>
+      <h2>真实场景下的改造记录与点评</h2>
+      <p>下面收录了不同起点、不同目标的改造记录。可以用关键词搜索，也可以切换标签筛选，找到与你情况接近的样本。</p>
+    </div>
+
+    <div class="filterbar">
+      <input id="q" type="search" placeholder="搜索发型、体态、职场形象…" aria-label="搜索改造记录">
+      <div class="chips" id="chips" role="group" aria-label="标签筛选">
+        <button class="chip is-on" data-tag="all">全部</button>
+        <button class="chip" data-tag="发型">发型</button>
+        <button class="chip" data-tag="妆容">妆容</button>
+        <button class="chip" data-tag="体态">体态</button>
+        <button class="chip" data-tag="职场">职场</button>
+        <button class="chip" data-tag="气质">气质</button>
+      </div>
+    </div>
+
+    <div id="list">
+      <article class="article" data-tags="发型 气质" data-key="发型 轮廓 方圆脸 层次 剪裁 气质">
+        <figure><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=500&q=60" alt="jy改造系统中为方圆脸设计的层次感短发改造案例" loading="lazy"></figure>
+        <div>
+          <h3><a href="#library">方圆脸的层次剪裁：把轮廓收进发型里</a></h3>
+          <p class="excerpt">脸宽与脸长的比例接近时，最忌讳厚重齐刘海与贴头皮的长直发。这组记录采用了耳上短层配合侧分，把视觉重心上移，下颌线条自然得到修饰。三个月复拍中，面部的紧致感提升主要来自发型轮廓而不是瘦身。</p>
+          <div class="bar">
+            <span>发型 · 气质</span>
+            <button class="act like" data-n="128">赞 128</button>
+            <button class="act fav">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-tags="妆容 职场" data-key="妆容 通勤 底妆 气色 职场 五分钟">
+        <figure><img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=500&q=60" alt="职场通勤五分钟底妆与唇色搭配实拍记录" loading="lazy"></figure>
+        <div>
+          <h3><a href="#library">五分钟通勤妆：把气色放在第一位</a></h3>
+          <p class="excerpt">通勤妆的核心不是遮盖，而是提亮。这组方案只保留润色隔离、眉形固定与一支偏暖调唇膏三个动作，用最少的时间获得最明显的精神度变化。连续记录两周后，平均用妆时间稳定在五分钟以内。</p>
+          <div class="bar">
+            <span>妆容 · 职场</span>
+            <button class="act like" data-n="96">赞 96</button>
+            <button class="act fav">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-tags="体态 气质" data-key="体态 肩颈 站姿 眼神 表达 气质 训练">
+        <figure><img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=500&q=60" alt="肩颈放松与站姿重心训练的教学场景" loading="lazy"></figure>
+        <div>
+          <h3><a href="#library">肩颈打开之后，气质的变化最有说服力</a></h3>
+          <p class="excerpt">含胸与探颈会让身高在视觉上缩短三到五厘米。这组记录围绕肩胛下沉、颈部延长与重心落在足弓三点展开，每天十五分钟，第八周时照片中的整体线条已明显舒展。</p>
+          <div class="bar">
+            <span>体态 · 气质</span>
+            <button class="act like" data-n="211">赞 211</button>
+            <button class="act fav">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-tags="职场 妆容" data-key="职场 形象 色彩 穿搭 衣橱 定位 妆容">
+        <figure><img src="https://images.unsplash.com/photo-1554151228-14d9def656e4?auto=format&fit=crop&w=500&q=60" alt="按色彩档案整理的职场衣橱与搭配示范" loading="lazy"></figure>
+        <div>
+          <h3><a href="#library">从 120 件到 28 件的衣橱整理实录</a></h3>
+          <p class="excerpt">衣橱膨胀带来的不是选择自由，而是决策疲劳。这组记录先做色彩档案，再按可互相搭配的原则精简，最终保留 28 件单品，却能组合出覆盖通勤、出差与聚餐的完整场景。</p>
+          <div class="bar">
+            <span>职场 · 妆容</span>
+            <button class="act like" data-n="143">赞 143</button>
+            <button class="act fav">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-tags="发型 妆容" data-key="发型 妆容 眉眼 刘海 眉形 妆面 整体">
+        <figure><img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=500&q=60" alt="眉眼结构调整前后的妆面细节对比记录" loading="lazy"></figure>
+        <div>
+          <h3><a href="#library">眉形与刘海的配合，决定脸部的干净程度</a></h3>
+          <p class="excerpt">眉形偏乱时，即使底妆干净，整张脸依然显得疲惫。这组记录把眉形固定为略带上扬的自然弧度，同时将刘海改为轻薄空气感，两者配合后眼部区域的明亮度提升明显。</p>
+          <div class="bar">
+            <span>发型 · 妆容</span>
+            <button class="act like" data-n="87">赞 87</button>
+            <button class="act fav">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-tags="气质" data-key="气质 表达 语速 眼神 微笑 镜头 稳定">
+        <figure><img src="https://images.unsplash.com/photo-1499996860823-5214fcc65f8f?auto=format&fit=crop&w=500&q=60" alt="镜头前视线管理与微笑练习的现场演练" loading="lazy"></figure>
+        <div>
+          <h3><a href="#library">镜头前的三个稳定动作，让表达更有底气</a></h3>
+          <p class="excerpt">面对镜头时的小动作会放大紧张感。这组记录训练的是视线落点、语速控制和手部安放位置三个变量，重复练习之后，原本需要十几条才能通过的拍摄，压缩到三条以内。</p>
+          <div class="bar">
+            <span>气质 · 表达</span>
+            <button class="act like" data-n="73">赞 73</button>
+            <button class="act fav">收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-note" id="empty">没有找到匹配的记录，试试更换搜索词或切换标签。</p>
+
+    <div class="quote" style="margin-top:2rem">
+      <p>“真正的变化往往发生在第三个月。前两个月是纠正，第三个月开始才是积累。当你发现自己不再需要临时化妆来见人，那说明jy改造系统已经在生活里生效了。”</p>
+      <cite>—— 颜序工作室 主理人</cite>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="background:#fff;border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">常见疑问</span>
+      <h2>关于改造与人越变越美的六个问题</h2>
+      <p>下面整理了学员最常提出的疑问，点击问题即可展开查看回答。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">改造一定要动手术或者大额投入吗？</button>
+        <div class="faq-a">不需要。jy改造系统关注的是审美定位、发型妆容、体态与气质这四类可控变量，它们都不涉及手术。大多数人的第一阶段预算集中在剪裁与基础妆品上，是可以在日常开支中安排的。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">多久能看到“人越变越美”的变化？</button>
+        <div class="faq-a">发型与妆容的调整通常在两周内即可被身边人察觉；体态与气质属于慢变量，一般需要八周以上才会形成稳定的肌肉记忆与行为习惯。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">男生也能使用这套系统吗？</button>
+        <div class="faq-a">可以。系统本身不限定性别，维度是通用的。区别在于诊断标准与方案细节：男生的重点通常落在发型轮廓、眉形整洁度、肩背线条与简洁的衣橱结构上。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么强调体态而不是体重？</button>
+        <div class="faq-a">体态是短期内最容易被感知的变化，而且不依赖不可控的体质因素。站姿舒展、肩颈放松带来的视觉身高与气场提升，往往比体重数字下降更直观。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">工作很忙，每天需要投入多少时间？</button>
+        <div class="faq-a">日课时间控制在十五分钟以内，包括体态练习与当日妆容加固。系统遵循“少量高频”的原则，避免三天打鱼两天晒网式的大块投入。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">中途觉得方向不合适可以调整吗？</button>
+        <div class="faq-a">可以。每四周有一次复盘节点，会结合复拍照片调整定位关键词。系统鼓励修正，因为定位本身就是在试错中逐渐清晰的过程。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="join">
+  <div class="wrap">
+    <div class="subscribe">
+      <span class="kicker" style="color:#ffd9a0">加入计划</span>
+      <h2>订阅每月的改造笔记与更新案例</h2>
+      <p>每月一封邮件，包含最新的点评案例、季节性的色彩建议，以及下一期训练营的时间安排。你可以随时退订。</p>
+      <form class="form-row" id="subForm" novalidate>
+        <input id="email" type="email" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+        <button class="btn" type="submit">立即订阅</button>
+        <button class="btn ghost" type="button" id="copyLink" style="background:transparent;color:#fff;border-color:#7fa9c6">复制本页链接</button>
+      </form>
+      <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>jy改造系统</h4>
+        <p>我们相信变美是一门可以学习的技术。通过审美诊断、发型妆容、体态与气质的系统训练，让每个人都能稳步地越变越美。工作室位于城市中心的形象空间，长期开放小组体验课。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">系统理念</a></li>
+          <li><a href="#pillars">改造维度</a></li>
+          <li><a href="#method">方法路径</a></li>
+          <li><a href="#library">实操案例</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>形象空间：周三至周日 10:00–19:00</li>
+          <li>预约邮箱：hello@yanxu-studio.example</li>
+          <li>体验课：每月第二周周六</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 颜序工作室 · jy改造系统 形象改造与气质养成</span>
+      <span>关键词：jy改造系统 · 人越变越美 · 审美诊断 · 气质养成</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top" aria-label="返回页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var tTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.nav a').forEach(function(x){x.classList.remove('is-active');});
+      a.classList.add('is-active');
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var q = document.getElementById('q');
+  var chips = document.querySelectorAll('.chip');
+  var arts = Array.prototype.slice.call(document.querySelectorAll('#list .article'));
+  var empty = document.getElementById('empty');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = q.value.trim().toLowerCase();
+    var shown = 0;
+    arts.forEach(function(el){
+      var tags = el.getAttribute('data-tags') || '';
+      var hay = (el.getAttribute('data-key') || '') + ' ' + el.textContent;
+      var okTag = activeTag === 'all' || tags.indexOf(activeTag) > -1;
+      var okKw = !kw || hay.toLowerCase().indexOf(kw) > -1;
+      var ok = okTag && okKw;
+      el.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    empty.style.display = shown ? 'none' : 'block';
+  }
+  q.addEventListener('input', applyFilter);
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){x.classList.remove('is-on');});
+      c.classList.add('is-on');
+      activeTag = c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-n'), 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.textContent = '赞 ' + base;
+      }else{
+        btn.classList.add('liked');
+        btn.textContent = '赞 ' + (base + 1);
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('faved');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var qBtn = item.querySelector('.faq-q');
+    qBtn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      qBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('subForm');
+  var email = document.getElementById('email');
+  var subMsg = document.getElementById('subMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = email.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      subMsg.textContent = '请输入正确的邮箱地址，例如 name@example.com';
+      email.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，我们会在下一期改造笔记中与你联系。';
+    showToast('订阅成功');
+    form.reset();
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); })
+      .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var t = document.createElement('textarea');
+      t.value = url; document.body.appendChild(t); t.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(t);
+    }
+  });
+
+  /* 返回顶部 */
+  var top = document.getElementById('top');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ top.classList.add('show'); } else { top.classList.remove('show'); }
+  }, {passive:true});
+  top.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"jy改造系统",
+  "description":"jy改造系统提供审美诊断、发型妆容、体态管理与气质养成的一站式形象改造方案，帮助每个人越变越美。",
+  "slogan":"让人越变越美的可执行方法论",
+  "url":"https://yanxu-studio.example/jy-gaizao",
+  "foundingDate":"2026-12-03",
+  "areaServed":"中国",
+  "sameAs":["https://yanxu-studio.example"],
+  "mainEntityOfPage":{
+    "@type":"WebPage",
+    "name":"jy改造系统人越变越美_形象改造变美指南_颜值提升方案",
+    "inLanguage":"zh-CN"
+  }
+}
+</script>
+</body>
+</html>
